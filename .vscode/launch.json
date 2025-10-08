@@ -1,0 +1,33 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "TestFX",
+            "request": "launch",
+            "mainClass": "TestFX",
+            "projectName": "Chanakya_e50e1b8c"
+        },
+        {
+            "type": "java",
+            "name": "ChanakyaUI",
+            "request": "launch",
+            "mainClass": "ui.ChanakyaUI",
+            "projectName": "Chanakya_e50e1b8c",
+            "vmArgs": "--module-path \"C:\\Users\\anish\\Academics\\MTech\\1-1\\OOPS-JAVA\\Practicals\\Chanakya\\lib\\javafx-sdk-25\\lib\" --add-modules javafx.controls,javafx.fxml"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "ChanakyaApp",
+            "request": "launch",
+            "mainClass": "ChanakyaApp",
+            "projectName": "Chanakya_e50e1b8c"
+        }
+    ]
+}
