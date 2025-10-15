@@ -139,7 +139,7 @@ public class ChanakyaUI extends Application {
                 seatingPlan.setStudentsPerBench(1);
             }
             seatingPlan.generatePlan();
-            status.setText("Seating plan generated!");
+            status.setText("Seating plan generated successfully!");
         });
 
         vbox.getChildren().addAll(lbl, tfBench, btnGenerate, status);
